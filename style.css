@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: black;
+}
+
+#overlay {
+    position: absolute;
+    z-index: 10;
+    width: 100%;
+    text-align: center;
+    top: 20px;
+    color: white;
+}
+
+#startAR {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #00bcd4;
+    color: white;
+}
